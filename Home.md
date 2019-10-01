@@ -7,7 +7,7 @@ _The Open Programmable Acceleration Engine (OPAE) Technology, included as part o
 While studying the OPAE SDK, I realized that it is not only possible to port OPAE to Xilinx FPGA devices, but also important to make OPAE a cross vendor platform which can abstract away the vendor specific features of FPGA devices. Both targeting the Data Center market and facilitating the adoption of FPGA devices, Intel and Xilinx provide equivalent technologies and drivers. Traditionally, those technologies and drivers form a barrier, preventing applications and accelerators from migrating freely among FPGA device vendors. However, the unified SW APIs and the standarized HW interfaces well documented by OPAE, provide FPGA accelerator SW/HW developers with an opportunity to write programs that can be deployed across FPGA devices and vendors. 
 
 ## The "opae-xilinx" project is an attempt to make [OPAE vendor neutral](https://github.com/RSPwFPGAs/opae-xilinx/wiki/The-evolution-to-Vendor-Neutral-OPAE).
-The project will be carried on alone the following steps:
+The project will be carried on along the following steps:
 1. Mimic the FIM interface logic with a Xilinx FPGA PCIe development board.
 2. Modify the OPAE-SDK to use Xilinx drivers for FME.
 3. Modify the Intel drivers for a vendor-neutral SW API and HW interface.
