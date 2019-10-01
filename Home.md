@@ -10,4 +10,4 @@ While studying the OPAE SDK, I realized that it is not only possible to port OPA
 The project will be carried on along the following steps:
 1. Mimic the FIM interface logic with a Xilinx FPGA PCIe development board.
 2. Modify the OPAE-SDK to use Xilinx drivers for FME.
-3. Modify the Intel drivers for a vendor-neutral SW API and HW interface.
+3. Modify the Intel drivers for a set of vendor-neutral SW API and HW interface.
