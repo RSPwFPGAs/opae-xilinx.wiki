@@ -4,4 +4,4 @@ Initially, the FIU and Port designs are debugged on real hardware on a PC with a
 
 Later on, both the FIU and Port designs are verified in simulation, which is provided in [./hw/prj/fim/](https://github.com/RSPwFPGAs/opae-xilinx/tree/master/hw/prj/fim), with a PCIe Root Complex BFM. However, this RTL-oriented sub-system simulation is limited by the capability of the test cases that are manually created.
 
-Only a full-system co-simulation can verify the entire data-path and interactions from application and driver running on PC down to accelerator residing in FPGA. Fortunately, I found [this wonderful work](http://compas.cs.stonybrook.edu/projects/fpgacloud/vm-hdl-cosim/), and I am working on setting up a full-system co-simulation of OPAE on QEMU and FIM on Vivado XSim.
+Only a full-system co-simulation can verify the entire data-path and interactions from application and driver running on PC down to accelerator residing in FPGA. Fortunately, I found [this wonderful work](http://compas.cs.stonybrook.edu/projects/fpgacloud/vm-hdl-cosim/), and I am working on setting up a full-system co-simulation of OPAE on QEMU and FIM on Vivado XSim.(11282019, Thanksgiving Day)
