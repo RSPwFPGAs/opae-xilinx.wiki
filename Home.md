@@ -9,5 +9,6 @@ While studying the OPAE SDK, I realized that it is not only possible to port OPA
 ## The "opae-xilinx" project is an attempt to make [OPAE vendor neutral](https://github.com/RSPwFPGAs/opae-xilinx/wiki/The-evolution-to-Vendor-Neutral-OPAE).
 The project will be carried on along the following steps:
 1. Emulate the FIU and AFU interface with a Xilinx FPGA PCIe development board.
-2. Emulate the FME interface by modifying the OPAE-SDK to use Xilinx drivers.
-3. Modify the OPAE-SDK for a set of vendor-neutral SW APIs and HW interfaces.
+2. Playing the OPAE-driver with a virtual FPGA card in the QEMU environment.
+3. Emulate the FME interface by modifying the OPAE-SDK to use Xilinx tools for PR and Thermal.
+4. Modify the OPAE-SDK for a set of vendor-neutral SW APIs and HW interfaces.
