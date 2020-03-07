@@ -13,7 +13,7 @@ Screen capture of OPAE driver behaviour on feature RAM in FIM:
 
 First accelerator App utilizing DMA over PCIe runs successfully!
 
-hello_fpga printout
+### hello_fpga printout
 ```shell
 [ 98%] Linking C executable ../bin/hello_fpga
 [ 99%] Built target hello_fpga
@@ -41,7 +41,7 @@ AFU_CDMASR@0x1004 = 0x1000
 AFU_CDMASR@0x1004 = 0x1002
 Done Running Test
 ```
-dme## sg log
+### dmesg printout
 ```dmesg
 [   64.749658] fpga_mgr_mod: loading out-of-tree module taints kernel.
 [   64.749688] fpga_mgr_mod: module verification failed: signature and/or required key missing - tainting kernel
