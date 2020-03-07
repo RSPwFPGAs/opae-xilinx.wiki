@@ -11,7 +11,7 @@ Screen capture of OPAE driver behaviour on feature RAM in FIM:
 
 ## Log 03072020
 
-First accelerator App utilizing DMA over PCIe runs successfully!
+First accelerator application utilizing DMA over PCIe runs successfully!
 
 ### hello_fpga printout
 ```shell
@@ -42,7 +42,7 @@ AFU_CDMASR@0x1004 = 0x1002
 Done Running Test
 ```
 ### dmesg printout
-**Driver:**
+**insmod drivers:**
 ```dmesg
 [   64.749658] fpga_mgr_mod: loading out-of-tree module taints kernel.
 [   64.749688] fpga_mgr_mod: module verification failed: signature and/or required key missing - tainting kernel
@@ -169,7 +169,7 @@ Done Running Test
 [   69.721023] LOG: call_stack: /home/user/opae-intel-fpga-driver-1.3.0-2/drivers/fpga/intel/region.c:   30: get_region_by_index
 [   69.721027] LOG: call_stack: /home/user/opae-intel-fpga-driver-1.3.0-2/drivers/fpga/intel/feature-dev.c:  205: fpga_register_dev_ops
 ```
-**App:**
+**execute application:**
 ```dmesg
 [   77.211377] LOG: call_stack: /home/user/opae-intel-fpga-driver-1.3.0-2/drivers/fpga/intel/afu.c:  962: afu_open
 [   77.211379] LOG: call_stack: /home/user/opae-intel-fpga-driver-1.3.0-2/include/feature-dev.h: 1855: fpga_inode_to_feature_dev
